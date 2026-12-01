@@ -165,7 +165,7 @@ python-dotenv==1.2.4
     # via
     #   pydantic-settings
     #   uvicorn
-python-multipart==0.0.33
+python-multipart==0.0.34
     # via fastapi
 pytz==2026.6
     # via backend-app
