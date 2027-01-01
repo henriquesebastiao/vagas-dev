@@ -189,7 +189,7 @@ sentry-sdk==2.75.0
     # via fastapi-cloud-cli
 shellingham==1.5.4
     # via typer
-soupsieve==4.1
+soupsieve==4.1.6
     # via beautifulsoup4
 sqlalchemy==2.1.8
     # via
