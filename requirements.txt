@@ -185,7 +185,7 @@ rich-toolkit==0.20.6
     #   fastapi-cloud-cli
 rignore==0.8.1
     # via fastapi-cloud-cli
-sentry-sdk==2.75.0
+sentry-sdk==3.1.0
     # via fastapi-cloud-cli
 shellingham==1.5.4
     # via typer
